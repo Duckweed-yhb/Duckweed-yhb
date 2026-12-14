@@ -1,3 +1,5 @@
+<img src="banner-fade.webp" width="100%" alt="星河横幅">
+
 ## 电力与协议
 
 - `moon-power-flow` — 三相不平衡配电网潮流计算，接 OpenDSS
