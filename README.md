@@ -24,3 +24,7 @@
 - `ArmilGrid` — 求职与学习路径的规划
 - `SlipAtlas` — 本地笔记的检索与摘要
 - `FrostSword` — Spring Boot + Vue3 的个人工具箱
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Duckweed-yhb&rank_icon=default&locale=cn&hide_title=true&hide_border=true&show_icons=true&bg_color=0d1117&title_color=e8eef8&text_color=c9d1d9&icon_color=6f9ed6" width="480" alt="GitHub 等级">
+</p>
